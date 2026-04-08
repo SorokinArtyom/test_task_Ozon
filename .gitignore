@@ -1,0 +1,10 @@
+### Python
+# Byte-compiled files
+__pycache__/
+
+# Virtual environments
+.venv
+env_for_test_api
+
+# Unit test / coverage reports
+.pytest_cache/
